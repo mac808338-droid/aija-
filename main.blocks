@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_print_message" id="NH1f_@v8|%tuF+lLbW-`" disabled-reasons="pxt_automatic_disabled" x="45" y="-259"><value name="text"><shadow type="text" id="rsaRCX|K)}M#`:{A2%;_" disabled-reasons="pxt_automatic_disabled"><field name="TEXT">Hello!</field></shadow></value></block><block type="device_show_leds" id="uUAWiBR]b243|~e=OcmF" disabled-reasons="pxt_automatic_disabled" x="738" y="-254"><field name="LEDS">`
+        . . . . . 
+        # # # . . 
+        . # # . . 
+        . . . . . 
+        . . . . .
+        `</field></block><block type="device_forever" id="v]c)-LQ]v%BVIxHG9@Gu" x="0" y="0"><statement name="HANDLER"><block type="basic_show_icon" id="%.0Q$g(yLrq:RpC%~U`O"><field name="i">IconNames.Heart</field></block></statement></block></xml>
